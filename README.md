@@ -13,4 +13,4 @@ PUT    /api/tasks/{id}     – Actualizar
 DELETE /api/tasks/{id}     – Eliminar  
 
 ## Levantar el proyecto
-el perro proyecto se levanta con el comando  php artisan serve
+el perro proyecto se levanta con el comando  php artisan serve# lab5
